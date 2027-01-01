@@ -15,6 +15,8 @@ VMmac is based on a copy (not a GitHub fork) of [UTM](https://github.com/utmapp/
   `com.vmmac` (override with `PRODUCT_BUNDLE_PREFIX`), so the app does not share
   settings or storage with an installed UTM.
 - `.gitignore` also ignores `Sysroot-*.zip` and `/build/`.
+- Replaced `README.md`. UTM's original is `Documentation/UTM-README.md`, with its
+  relative links adjusted.
 - Added this file.
 
 ## Obligations when distributing
@@ -22,7 +24,8 @@ VMmac is based on a copy (not a GitHub fork) of [UTM](https://github.com/utmapp/
 - UTM is Apache-2.0: keep `LICENSE` and the copyright notices, and mark changed files.
   Apache-2.0 does not grant rights to UTM's name or trademarks, so a released
   product needs its own name, icon and bundle identifiers.
-- UTM uses GPL/LGPL components (see the License section of `README.md`), including
+- UTM uses GPL/LGPL components (see the License section of
+  `Documentation/UTM-README.md`), including
   QEMU and DXMT. Releases that include them must meet those licences, including
   making the corresponding source available.
 - D3DMetal is an Apple component. Confirm the right to redistribute it before
